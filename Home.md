@@ -1,4 +1,4 @@
-<img width="700" height="400" alt="nextmove" src="https://github.com/user-attachments/assets/37400191-5d35-455d-b15d-3d9cb07c6553" />
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/fcd0b330-620a-4a85-b6ee-2c17ac2f01cd" />
 
 # Introdução ao Projeto
 
@@ -13,5 +13,5 @@ O resultado é uma aplicação leve e executável localmente que permite ao usu�
 # Prints
 
 <img width="800" height="633" alt="image" src="https://github.com/user-attachments/assets/045344b9-d92c-4dc7-a1a1-d17b464f63b3" />
-<img width="659" height="703" alt="image" src="https://github.com/user-attachments/assets/6ab4a5ac-b4a1-48cb-90fb-0098f1b149a0" />
+<img width="800" height="633" alt="image" src="https://github.com/user-attachments/assets/6ab4a5ac-b4a1-48cb-90fb-0098f1b149a0" />
 
