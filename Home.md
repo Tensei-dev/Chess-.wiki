@@ -10,3 +10,4 @@ No sistema, o frontend é responsável pela interface do tabuleiro e pela captur
 
 O resultado é uma aplicação leve e executável localmente que permite ao usuário jogar xadrez contra um oponente automatizado enquanto também demonstra uma arquitetura simples e organizada de aplicação web full-stack.
 
+# Prints
