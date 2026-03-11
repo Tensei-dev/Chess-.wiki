@@ -1,4 +1,4 @@
-<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/fcd0b330-620a-4a85-b6ee-2c17ac2f01cd" />
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/e55c35bd-3a8f-47bb-870c-65718a5474c9" />
 
 # Introdução ao Projeto
 
