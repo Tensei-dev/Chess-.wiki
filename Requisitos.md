@@ -1,3 +1,5 @@
+# Histórias
+
 # Requisitos Não Funcionais
 
 Os requisitos não funcionais definem características de qualidade, restrições técnicas e padrões que o sistema deve atender durante sua operação. Diferentemente dos requisitos funcionais, que descrevem as funcionalidades do sistema, os requisitos não funcionais estabelecem critérios relacionados ao desempenho, usabilidade, confiabilidade, segurança e infraestrutura da aplicação.
