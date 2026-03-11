@@ -1,5 +1,123 @@
 # Histórias
 
+### Setup do Projeto
+
+Como desenvolvedor,
+eu quero configurar a estrutura inicial do projeto,
+para que o ambiente de desenvolvimento esteja preparado para implementar as funcionalidades do sistema de xadrez.
+
+Critérios de Aceitação:
+
+Estrutura de pastas do projeto organizada.
+
+Dependências principais instaladas (Node.js, Express, PostgreSQL, Chess.js).
+
+Backend inicial configurado e executável.
+
+Frontend inicial configurado para comunicação com o backend.
+
+### API Básica de Backend
+
+Como sistema,
+eu quero possuir uma API backend básica,
+para que o frontend possa enviar e receber informações relacionadas ao estado da partida de xadrez.
+
+Critérios de Aceitação:
+
+API desenvolvida utilizando Express.
+
+Criação de rota para iniciar uma nova partida.
+
+Criação de rota para buscar o estado atual do jogo.
+
+Criação de rota para envio de movimentos.
+
+Respostas da API em formato JSON.
+
+### Esquema Inicial de Banco de Dados
+
+Como sistema,
+eu quero possuir um banco de dados estruturado,
+para armazenar as partidas e os movimentos realizados durante o jogo.
+
+Critérios de Aceitação:
+
+Banco de dados PostgreSQL configurado.
+
+Tabela para armazenar partidas criada.
+
+Tabela para armazenar movimentos criada.
+
+Relacionamento entre partidas e movimentos definido.
+
+Persistência de dados funcionando corretamente.
+
+### Interface do Tabuleiro
+
+Como jogador,
+eu quero visualizar e interagir com um tabuleiro de xadrez na interface,
+para poder selecionar peças e realizar jogadas durante a partida.
+
+Critérios de Aceitação:
+
+Tabuleiro de xadrez exibido na interface.
+
+Peças posicionadas corretamente no início da partida.
+
+Possibilidade de selecionar peças com clique.
+
+Possibilidade de escolher a casa de destino da jogada.
+
+Interface atualiza após cada movimento.
+
+### Validação das Jogadas
+
+Como sistema,
+eu quero validar todos os movimentos realizados no jogo,
+para garantir que apenas jogadas permitidas pelas regras do xadrez sejam executadas.
+
+Critérios de Aceitação:
+
+Integração com a biblioteca Chess.js.
+
+Movimentos inválidos são rejeitados pelo sistema.
+
+Movimentos válidos são aplicados ao estado do jogo.
+
+O frontend recebe o estado atualizado do tabuleiro após a validação.
+
+### Gerenciamento do Estado do Jogo
+
+Como sistema,
+eu quero manter e atualizar o estado atual da partida,
+para garantir que o tabuleiro exibido represente corretamente a situação real do jogo.
+
+Critérios de Aceitação:
+
+Estado do tabuleiro armazenado no backend.
+
+Utilização da representação FEN para armazenar o estado do jogo.
+
+Atualização do estado após cada jogada.
+
+Sincronização entre frontend e backend.
+
+### Detecção do Fim de Jogo
+
+Como sistema,
+eu quero detectar automaticamente quando uma partida termina,
+para informar ao jogador o resultado da partida.
+
+Critérios de Aceitação:
+
+Sistema detecta situações de checkmate.
+
+Sistema detecta situações de empate.
+
+Status da partida atualizado no banco de dados.
+
+Usuário informado quando o jogo termina.
+
 # Requisitos Não Funcionais
 
 Os requisitos não funcionais definem características de qualidade, restrições técnicas e padrões que o sistema deve atender durante sua operação. Diferentemente dos requisitos funcionais, que descrevem as funcionalidades do sistema, os requisitos não funcionais estabelecem critérios relacionados ao desempenho, usabilidade, confiabilidade, segurança e infraestrutura da aplicação.
