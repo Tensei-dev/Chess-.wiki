@@ -1,5 +1,7 @@
 # Histórias
 
+As histórias de desenvolvimento a seguir representam as funcionalidades planejadas e implementadas durante a construção do sistema. Cada história descreve um objetivo específico do projeto, focado na evolução incremental da aplicação. Todas as histórias previstas foram desenvolvidas e entregues com sucesso, resultando na implementação completa do sistema conforme o planejamento inicial.
+
 ### Setup do Projeto
 
 Como desenvolvedor,
