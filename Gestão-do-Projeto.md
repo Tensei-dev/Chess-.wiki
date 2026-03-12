@@ -16,4 +16,27 @@ Por fim, o integrante Pedro Aguiar atuou como SQL Analyst, sendo responsável pe
 
 # Números e Informações do Projeto
 
+### Kick-off do projeto
+
+O projeto teve início em 19/12, que foi o início da Sprint 1.
+
+### Descrição Quantitativa do Projeto
+
+O projeto teve início em 19 de dezembro, data definida como o kick-off da primeira sprint. O desenvolvimento foi organizado utilizando a metodologia ágil Scrum, sendo estruturado em 4 sprints ao longo do projeto.
+
+A Sprint 1 iniciou em 19/12 e foi concluída em 06/02, sendo seguida pelo planejamento da Sprint 2 no dia 07/02.
+
+A Sprint 2 iniciou em 08/02 e terminou em 17/02, com a realização da reunião de review em 18/02 e planejamento da Sprint 3 em 19/02.
+
+A Sprint 3 iniciou em 20/02 e foi finalizada em 01/03, seguida da reunião de review em 02/03 e planejamento da Sprint 4 em 03/03.
+
+A Sprint 4 teve início em 03/03 e foi concluída em 09/03, marcando o encerramento do desenvolvimento do projeto.
+
+Durante o desenvolvimento foram implementadas 7 histórias principais, distribuídas entre as quatro sprints de forma equilibrada, garantindo evolução incremental do sistema até sua conclusão.
+
+### Burndown Chart
+<img width="1000" height="700" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/bfadd84c-1a0e-4399-8c13-a9a08be4baa5" />
+
+O gráfico Burndown apresenta a evolução do desenvolvimento do projeto ao longo das quatro sprints. Inicialmente o backlog possuía 7 histórias, que foram sendo concluídas progressivamente ao longo das sprints até atingir zero histórias restantes ao final da Sprint 4, indicando a conclusão de todas as funcionalidades planejadas.
+
 Ao longo do desenvolvimento do projeto, a equipe manteve uma boa organização das atividades e uma comunicação eficiente entre os integrantes, o que contribuiu diretamente para o andamento consistente do trabalho. Graças ao planejamento adequado das tarefas e ao comprometimento de cada membro em seu respectivo papel dentro da metodologia Scrum, todas as funcionalidades planejadas para cada etapa foram concluídas dentro do prazo estabelecido. Dessa forma, não houve ocorrência de transbordo de tarefas entre as Sprints, demonstrando que o processo de desenvolvimento foi bem estruturado e executado de maneira colaborativa e eficiente por toda a equipe.
