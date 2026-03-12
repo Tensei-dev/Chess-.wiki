@@ -39,4 +39,6 @@ Durante o desenvolvimento foram implementadas 7 histórias principais, distribu�
 
 O gráfico Burndown apresenta a evolução do desenvolvimento do projeto ao longo das quatro sprints. Inicialmente o backlog possuía 7 histórias, que foram sendo concluídas progressivamente ao longo das sprints até atingir zero histórias restantes ao final da Sprint 4, indicando a conclusão de todas as funcionalidades planejadas.
 
+### Decorrer das Sprints
+
 Ao longo do desenvolvimento do projeto, a equipe manteve uma boa organização das atividades e uma comunicação eficiente entre os integrantes, o que contribuiu diretamente para o andamento consistente do trabalho. Graças ao planejamento adequado das tarefas e ao comprometimento de cada membro em seu respectivo papel dentro da metodologia Scrum, todas as funcionalidades planejadas para cada etapa foram concluídas dentro do prazo estabelecido. Dessa forma, não houve ocorrência de transbordo de tarefas entre as Sprints, demonstrando que o processo de desenvolvimento foi bem estruturado e executado de maneira colaborativa e eficiente por toda a equipe.
